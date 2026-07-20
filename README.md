@@ -1,4 +1,4 @@
-<h1 align="center">👋 Lorenz Hornig</h1>
+<h1 align="center">👋 Lorenz</h1>
 <p align="center"><b>KI-Entwickler & Builder · Schweiz</b><br>
 Ich baue KI-Produkte, die man anfassen kann — von Multi-Agenten-Systemen bis zu Web- & Desktop-Apps.<br>
 <i>AI developer & builder — I ship real, running AI products, not slides.</i></p>
