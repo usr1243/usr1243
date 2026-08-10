@@ -17,7 +17,7 @@ Ich baue KI-Produkte, die man anfassen kann — von Multi-Agenten-Systemen bis z
 | **Claude Agent Toolkit** | 10 selbstgebaute KI-Agenten inkl. mehrschichtiger Orchestrierung | — | [↗](https://github.com/usr1243/claude-agent-toolkit) |
 | **Passerelle Lerntool** | Lern-PWA mit Spaced Repetition & KI-Assistent | [↗](https://usr1243.github.io/passerelle-lerntool/passerelle_lerntool.html) | [↗](https://github.com/usr1243/passerelle-lerntool) |
 | **Questside** | Gamifizierte Quest-App (500+ Challenges, XP, Level) | [↗](https://questside.app) | — |
-| **Filmtracker** | Persönliche Film-Datenbank (639 Filme, TMDb) | [↗](https://filmtrackerbambo.questside.workers.dev) | [↗](https://github.com/usr1243/filmtracker) |
+| **Filmtracker** | Persönliche Film-Datenbank (639 Filme, TMDb) | — | [↗](https://github.com/usr1243/filmtracker) |
 | **Budget Tracker CH** | Budget-App, in der sich Ausgaben per Apple Pay selbst erfassen | [↗](https://budgetplaner.questside.workers.dev) | [↗](https://github.com/usr1243/budget-tracker) |
 | **MedDoc Analyzer** | Desktop-App mit lokaler KI für eine CH-Arztpraxis-Kette (Case-Study) | — | — |
 
