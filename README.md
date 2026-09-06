@@ -14,7 +14,7 @@ Ich baue KI-Produkte, die man anfassen kann — von Multi-Agenten-Systemen bis z
 | Projekt | Was / What | Live | Code |
 |---|---|:--:|:--:|
 | **HandwerkOS** | KI-Agenten-Backoffice für Schweizer Handwerksbetriebe (Orchestrator + Sub-Agenten) | [↗](https://handwerkos-app.vercel.app) | — |
-| **Claude Agent Toolkit** | 10 selbstgebaute KI-Agenten inkl. mehrschichtiger Orchestrierung | — | [↗](https://github.com/usr1243/claude-agent-toolkit) |
+| **Claude Agent Toolkit** | 5 selbstgebaute KI-Agenten — je erklärt: welches Alltagsproblem, wie gebaut (inkl. mehrschichtiger Orchestrierung) | — | [↗](https://github.com/usr1243/claude-agent-toolkit) |
 | **Passerelle Lerntool** | Lern-PWA mit Spaced Repetition & KI-Assistent | [↗](https://usr1243.github.io/passerelle-lerntool/passerelle_lerntool.html) | [↗](https://github.com/usr1243/passerelle-lerntool) |
 | **Questside** | Gamifizierte Quest-App (500+ Challenges, XP, Level) | [↗](https://questside.app) | — |
 | **Filmtracker** | Öffentliche Film-Datenbank mit eigenem Login (TMDb, KI-Import) | [↗](https://filmtracker-public.questside.workers.dev/landing) | [↗](https://github.com/usr1243/filmtracker-public) |
