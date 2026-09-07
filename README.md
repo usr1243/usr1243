@@ -20,6 +20,7 @@ Ich baue KI-Produkte, die man anfassen kann — von Multi-Agenten-Systemen bis z
 | **Filmtracker** | Öffentliche Film-Datenbank mit eigenem Login (TMDb, KI-Import) | [↗](https://filmtracker-public.questside.workers.dev/landing) | [↗](https://github.com/usr1243/filmtracker-public) |
 | **Budget Tracker CH** | Budget-App, in der sich Ausgaben per Apple Pay selbst erfassen | [↗](https://budgetplaner.questside.workers.dev) | [↗](https://github.com/usr1243/budget-tracker) |
 | **MedDoc Analyzer** | Desktop-App mit lokaler KI für eine CH-Arztpraxis-Kette (Case-Study) | — | — |
+| **Crypto Signal Bot** | Bot, der einen Trader ohne Zeit zum Traden ersetzen soll (freqtrade, ehrlich vermessen) | — | [↗](https://github.com/usr1243/crypto-signal-bot) |
 
 ---
 
