@@ -1,30 +1,30 @@
-<h1 align="center">👋 Lorenz</h1>
-<p align="center"><b>KI-Entwickler & Builder · Schweiz</b><br>
-Ich baue KI-Produkte, die man anfassen kann — von Multi-Agenten-Systemen bis zu Web- & Desktop-Apps.<br>
-<i>AI developer & builder — I ship real, running AI products, not slides.</i></p>
+### Ich baue KI-Produkte, die man anfassen kann.
+_I build AI products you can actually touch._
 
-<p align="center">
-  🔗 <b><a href="https://usr1243.github.io">Portfolio ansehen / View portfolio</a></b>
-</p>
+**[Zum Portfolio / See the portfolio → usr1243.github.io](https://usr1243.github.io)**
 
----
+Auf der Seite läuft eine Schnur durch alle zwölf Projekte. Scroll hinunter und fass an, was du siehst.
+_A single cord runs through all twelve projects. Scroll down and touch what you see._
 
-### 🚀 Ausgewählte Projekte / Selected projects
-
-| Projekt | Was / What | Live | Code |
+| Projekt / Project | Worum es geht / What it does | Live | Code |
 |---|---|:--:|:--:|
-| **HandwerkOS** | KI-Agenten-Backoffice für Schweizer Handwerksbetriebe (Orchestrator + Sub-Agenten) | [↗](https://handwerkos-app.vercel.app) | — |
-| **Claude Agent Toolkit** | 5 selbstgebaute KI-Agenten — je erklärt: welches Alltagsproblem, wie gebaut (inkl. mehrschichtiger Orchestrierung) | — | [↗](https://github.com/usr1243/claude-agent-toolkit) |
-| **Passerelle Lerntool** | Lern-PWA mit Spaced Repetition & KI-Assistent | [↗](https://usr1243.github.io/passerelle-lerntool/passerelle_lerntool.html) | [↗](https://github.com/usr1243/passerelle-lerntool) |
-| **Questside** | Gamifizierte Quest-App (500+ Challenges, XP, Level) | [↗](https://questside.app) | — |
-| **Filmtracker** | Öffentliche Film-Datenbank mit eigenem Login (TMDb, KI-Import) | [↗](https://filmtracker-public.questside.workers.dev/landing) | [↗](https://github.com/usr1243/filmtracker-public) |
-| **Budget Tracker CH** | Budget-App, in der sich Ausgaben per Apple Pay selbst erfassen | [↗](https://budgetplaner.questside.workers.dev) | [↗](https://github.com/usr1243/budget-tracker) |
-| **MedDoc Analyzer** | Desktop-App mit lokaler KI für eine CH-Arztpraxis-Kette (Case-Study) | — | — |
-| **Crypto Signal Bot** | Bot, der einen Trader ohne Zeit zum Traden ersetzen soll (freqtrade, ehrlich vermessen) | — | [↗](https://github.com/usr1243/crypto-signal-bot) |
+| **Stampy** | Zeiterfassung mit einem einzigen Knopf<br>_Time tracking with a single button_ | [ausprobieren](https://stampy.pages.dev/ausprobieren) | |
+| **Tourenplaner** | Stellt die gewohnte Liefertour um, wenn ein Kunde ausfällt (in Arbeit)<br>_Adjusts the usual delivery route when a customer drops out (in progress)_ | | |
+| **Filmtracker** | Film-Datenbank mit eigenem Login, Poster kommen automatisch<br>_Movie database with its own login, posters come automatically_ | [ansehen](https://filmtracker-public.questside.workers.dev) | [Code](https://github.com/usr1243/filmtracker-public) |
+| **Bussenrechner** | Was eine Verkehrsbusse in der Schweiz kostet<br>_What a traffic fine costs in Switzerland_ | [ansehen](https://bussenrechner-ch.questside.workers.dev) | |
+| **FilmCraft, erweitert** | Offenes Schnittprogramm mit meinem eigenen Ablauf darin<br>_Open source editor with my own workflow built in_ | | |
+| **MedDoc Analyzer** | Lokale KI benennt Arztberichte, ein Mensch bestätigt (Kundenprojekt)<br>_Local AI names medical reports, a person confirms (client project)_ | | |
+| **Passerelle Lerntool** | Lern-App mit Karteikarten, die im richtigen Moment wiederkommen<br>_Study app with flashcards that return at the right moment_ | [ansehen](https://usr1243.github.io/passerelle-lerntool/) | [Code](https://github.com/usr1243/passerelle-lerntool) |
+| **Budget Tracker CH** | Wer mit Apple Pay zahlt, muss nichts mehr eintippen<br>_Pay with Apple Pay and the expense records itself_ | [ansehen](https://budgetplaner.questside.workers.dev) | [Code](https://github.com/usr1243/budget-tracker) |
+| **Moto Weather Route** | Wetter entlang der ganzen Motorradroute<br>_Weather along the whole motorcycle route_ | [ansehen](https://usr1243.github.io/motoweather/) | [Code](https://github.com/usr1243/motoweather) |
+| **Kamera-Import** | Kamera einstecken, der Mac kopiert und vergleicht<br>_Plug in the camera, the Mac copies and compares_ | | [Code](https://github.com/usr1243/camimport) |
+| **Crypto Signal Bot** | Bewertet Kurse rund um die Uhr, die KI darf nur bremsen<br>_Evaluates prices around the clock, the AI may only brake_ | | [Code](https://github.com/usr1243/crypto-signal-bot) |
+| **HandwerkOS** | Backoffice aus KI-Agenten für Handwerksbetriebe (Prototyp)<br>_Back-office made of AI agents for trade businesses (prototype)_ | [Demo](https://handwerkos-app.vercel.app) | |
 
----
+Wie meine KI-Agenten aufgebaut sind, steht im [Claude Agent Toolkit](https://github.com/usr1243/claude-agent-toolkit).
+_How my AI agents are built: see the [Claude Agent Toolkit](https://github.com/usr1243/claude-agent-toolkit)._
 
-### 🛠️ Stack
-`TypeScript` · `Next.js` · `React` · `Vanilla JS / PWA` · `Cloudflare Workers` · `Electron` · `Prisma` · `Claude / Anthropic API` · `Multi-Agent Orchestration` · `Ollama`
+**Stack:** `TypeScript` · `Next.js` · `React` · `Vanilla JS / PWA` · `Cloudflare Workers` · `Electron` · `Prisma` · `Claude / Anthropic API` · `Multi-Agent Orchestration` · `Ollama`
 
-<p align="center"><sub>🇨🇭 Auf Jobsuche · offen für Anfragen — open to opportunities</sub></p>
+Schweiz. Auf Jobsuche, offen für Anfragen.
+_Switzerland. Open to opportunities._
